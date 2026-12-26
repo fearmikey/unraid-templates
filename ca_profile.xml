@@ -1,0 +1,7 @@
+<CommunityApplications>
+  <Profile>
+    Hi, I'm Mike. I write open-source Android apps and the self-hosted servers that go with them, and I publish the Unraid templates for those servers here. Questions and bug reports are welcome on each app's GitHub issues.
+  </Profile>
+  <Icon>https://raw.githubusercontent.com/fearmikey/unraid-templates/main/icon.svg</Icon>
+  <WebPage>https://github.com/fearmikey</WebPage>
+</CommunityApplications>
